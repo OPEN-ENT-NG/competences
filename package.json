@@ -52,7 +52,7 @@
     "jest-environment-node": "^23.0.0",
     "moment": "^2.21.0",
     "ts-jest": "^26.4.2",
-    "sass": "^1.49.9",
+    "sass": "1.99.0",
     "entcore-css-lib": "npm:@edifice.io/csslib@4.1.0"
   }
 }
