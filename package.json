@@ -31,8 +31,8 @@
     "chart.js": "^2.7.2",
     "color": "^3.1.2",
     "core-js": "2.4.1",
-    "entcore": "dev",
-    "entcore-toolkit": "dev",
+    "entcore": "npm:@edifice.io/infra-front@dev",
+    "entcore-toolkit": "npm:@edifice.io/toolkit@dev",
     "gulp": "3.9.1",
     "gulp-clean": "^0.3.2",
     "gulp-sourcemaps": "^2.6.0",
@@ -53,6 +53,6 @@
     "moment": "^2.21.0",
     "ts-jest": "^26.4.2",
     "sass": "^1.49.9",
-    "entcore-css-lib": "npm:ode-csslib@4.1.0"
+    "entcore-css-lib": "npm:@edifice.io/csslib@4.1.0"
   }
 }
